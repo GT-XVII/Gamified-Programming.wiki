@@ -23,6 +23,7 @@ users learn learn Python through :
 
 ## Dependencies : 
 
-* JSON Files for contents and quizzes 
-* External Libraries to process JSON files 
+* JSON Files for contents and quizzes (which we already have in a structured and valid manner) 
+* External Libraries such as to process JSON files 
+* UI/UX that renders content dynamically and collects user input 
 
