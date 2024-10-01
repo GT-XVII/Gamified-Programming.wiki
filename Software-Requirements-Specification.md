@@ -1,5 +1,15 @@
 # Python Leaning Game  - Software Requirements Specification 
 
+## Proof of Version Control
+
+The project documentation and version control are managed on the project’s wiki. All changes to the Software Requirements Specification (SRS) and other project documentation can be found here:
+
+- [Python Game Wiki](https://github.com/GT-XVII/Gamified-Programming/wiki)
+
+Please refer to the wiki page for the latest version and changes.
+
+
+
 ## Table of contents
 - [Table of contents](#table-of-contents)
 - [Introduction](#1-introduction)
