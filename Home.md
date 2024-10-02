@@ -1,1 +1,3 @@
 Welcome to the Gamified-Programming wiki!
+
+This is our miro board : https://miro.com/welcomeonboard/cHJjcWlBb3ExSjg1UDNEMFBGWUZPT096OGU2bFlCM21PaXpobzVjcUNrcTdUUEdhWWFjblRvQXl5OE5QU1h3MnwzNDU4NzY0NTcyMzM0NjM5ODUzfDI=?share_link_id=728463839655
