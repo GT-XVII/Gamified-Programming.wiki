@@ -61,29 +61,12 @@ After submitting each answer, the system instantly provides feedback by showing 
 2. The quiz is correctly created and contains functioning JSON data 
 
 ## 11. Activity Diagram
+Link, in case image doesn´t load : 
+[View Diagram](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.drawio#R%3Cmxfile%3E%3Cdiagram%20name%3D%22Page-1%22%20id%3D%22e7e014a7-5840-1c2e-5031-d8a46d1fe8dd%22%3E7V1bc5s4FP41ntk%2BJMNVwGOapLvd3XY7m700TxkCis0WkAvYjvvrVwJxkYRjTADZbjvTCRaSwOfy6dPRkTzTr6PnnxN3ufiAfBjONMV%2Fnuk3M03TNdvBf0jJtihRDd0uSuZJ4NOyuuAu%2BAZpoUJLV4EPU6ZihlCYBUu20ENxDL2MKXOTBG3Yak8oZJ%2B6dOdQKLjz3FAs%2FTfwswUtVYFT3%2FgFBvMFfbStgeLGo%2Bt9mSdoFdPnxSiGxZ3ILbuh3zFduD7aNIr025l%2BnSCUFVfR8zUMiVxLiRXt3u24W71yAuOsS4M%2FPqxvVr%2F%2BZr%2F%2FtA6eHv6cK%2F8s4YVBu1m74YrK4srLUEJfOduWEsJvvySXqygsKuhv1zDJAizD391HGH5CaZAFKMZVHlGWoahR4SoM5uRGhpa4dJFFIf6g4kv6bFwNPu%2F8VmolK2x%2FEEUwS7a4Cm1gKlS81PRs%2BnFTq1GnRYuGAgEtc6nhzKuOawniCyrEQwSqCQIVZAlj%2F4oYLf7khW6aBh4rltyeIHmKUgkJ%2BoIF7xVRQwZmiwzKsgSG)
 
-<!-- draw.io diagram -->
-<div class="mxgraph" style="max-width:100%;border:1px solid transparent;" data-mxgraph="{&quot;highlight&quot;:&quot;#0000ff&quot;,&quot;nav&quot;:true,&quot;zoom&quot;:2,&quot;resize&quot;:true,&quot;toolbar&quot;:&quot;zoom layers tags lightbox&quot;,&quot;edit&quot;:&quot;_blank&quot;,&quot;xml&quot;:&quot;&lt;mxfile host=\&quot;app.diagrams.net\&quot; agent=\&quot;Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15\&quot; version=\&quot;24.7.17\&quot;&gt;
-  &lt;diagram name=\&quot;Page-1\&quot; id=\&quot;e7e014a7-5840-1c2e-5031-d8a46d1fe8dd\&quot;&gt;
-    &lt;mxGraphModel dx=\&quot;3289\&quot; dy=\&quot;1438\&quot; grid=\&quot;1\&quot; gridSize=\&quot;10\&quot; guides=\&quot;1\&quot; tooltips=\&quot;1\&quot; connect=\&quot;1\&quot; arrows=\&quot;1\&quot; fold=\&quot;1\&quot; page=\&quot;1\&quot; pageScale=\&quot;1\&quot; pageWidth=\&quot;1169\&quot; pageHeight=\&quot;826\&quot; background=\&quot;none\&quot; math=\&quot;0\&quot; shadow=\&quot;0\&quot;&gt;
-      &lt;root&gt;
-        &lt;mxCell id=\&quot;0\&quot; /&gt;
-        &lt;mxCell id=\&quot;1\&quot; parent=\&quot;0\&quot; /&gt;
-        &lt;mxCell id=\&quot;OMvDuJK8IPvif_Rg0Vpe-41\&quot; value=\&quot;Actor\&quot; style=\&quot;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;\&quot; vertex=\&quot;1\&quot; parent=\&quot;1\&quot;&gt;
-          &lt;mxGeometry x=\&quot;500\&quot; y=\&quot;80\&quot; width=\&quot;30\&quot; height=\&quot;60\&quot; as=\&quot;geometry\&quot; /&gt;
-        &lt;/mxCell&gt;
-        &lt;mxCell id=\&quot;OMvDuJK8IPvif_Rg0Vpe-42\&quot; value=\&quot;\&quot; style=\&quot;endArrow=classic;html=1;rounded=0;\&quot; edge=\&quot;1\&quot; parent=\&quot;1\&quot;&gt;
-          &lt;mxGeometry width=\&quot;50\&quot; height=\&quot;50\&quot; relative=\&quot;1\&quot; as=\&quot;geometry\&quot;&gt;
-            &lt;mxPoint x=\&quot;514.66\&quot; y=\&quot;170\&quot; as=\&quot;sourcePoint\&quot; /&gt;
-            &lt;mxPoint x=\&quot;514.66\&quot; y=\&quot;220\&quot; as=\&quot;targetPoint\&quot; /&gt;
-            &lt;Array as=\&quot;points\&quot;&gt;
-              &lt;mxPoint x=\&quot;514.66\&quot; y=\&quot;200\&quot; /&gt;
-            &lt;/Array&gt;
-          &lt;/mxGeometry&gt;
-        &lt;/mxCell&gt;
-        &lt;mxCell id=\&quot;OMvDuJK8IPvif_Rg0Vpe-43\&quot; value=\&quot;&amp;lt;span style=&amp;quot;text-align: start; font-size: medium;&amp;quot;&amp;gt;User selects a lesson&amp;amp;nbsp;&amp;lt;/span&amp;gt;\&quot; style=\&quot;rounded=1;whiteSpace=wrap;html=1;\&quot; vertex=\&quot;1\&quot; parent=\&quot;1\&quot;&gt;
-          &lt;mxGeometry x=\&quot;450\&quot; y=\&quot;230\&quot; width=\&quot;120\&quot; height=\&quot;60\&quot; as=\&quot;geometry\&quot; /&gt;
-        &lt;/mxCell&gt;
+Image itself : 
+![Diagram](https://github.com/GT-XVII/Gamified-Programming/blob/946a4d9357b7e2e7c911124fad10f2b1490838d9/Untitled%20Diagram.drawio.png?raw=true)
+
 
 
 
