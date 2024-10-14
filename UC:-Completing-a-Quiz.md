@@ -67,6 +67,15 @@ Link, in case image doesn´t load :
 Image itself : 
 ![Diagram](https://github.com/GT-XVII/Gamified-Programming/blob/946a4d9357b7e2e7c911124fad10f2b1490838d9/Untitled%20Diagram.drawio.png?raw=true)
 
+## 12. Mockup
+Course Description
+![image](https://github.com/user-attachments/assets/34e72f76-4852-4f0e-a020-9b4b2a6e7504)
+
+Question and input field
+![image](https://github.com/user-attachments/assets/e8b47674-9dae-4b16-a06d-70ee519d320c)
+
+Answer verification field
+![image](https://github.com/user-attachments/assets/df88c5ae-3aff-4882-8910-7980d31417b7)
 
 
 
