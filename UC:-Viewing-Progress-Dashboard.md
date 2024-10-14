@@ -47,3 +47,7 @@ The dashboard displays information such as  completed lessons, and overall perfo
 
 ## 9. Mockup
 ![image](https://github.com/user-attachments/assets/29b47a2c-5f7c-4a9e-893a-9cc3dc9367d6)
+
+## 10. Activity Diagram 
+![Use Case 2 Diagram](https://github.com/GT-XVII/Gamified-Programming/blob/883b8139ce7a3380e39879c46c8e22987ad518e5/usecase2.drawio.png)
+
