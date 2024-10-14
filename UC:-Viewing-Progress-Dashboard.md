@@ -44,3 +44,6 @@ The dashboard displays information such as  completed lessons, and overall perfo
 ## 8. Assumptions
 - The user has successfully completed quizzes, and the system has saved their progress.
 - The database contains accurate information on the user performance.
+
+## 9. Mockup
+![image](https://github.com/user-attachments/assets/29b47a2c-5f7c-4a9e-893a-9cc3dc9367d6)
