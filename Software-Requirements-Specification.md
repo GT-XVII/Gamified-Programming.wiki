@@ -204,5 +204,9 @@ Content Display: The educational content will be displayed before each quiz.
 ### 3.12 Applicable Standards
 - Clean code standards for Python and Node.js.
 
-## 4. Supporting Information
+## 4 Use Case Diagram
+![UseCaseDiagram drawio](https://github.com/user-attachments/assets/eaa8318b-cbaa-4649-8ad3-75a6ba3cf531)
+
+
+## 5. Supporting Information
 For more information, visit the project repository or documentation page.
