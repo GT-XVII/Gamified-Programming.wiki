@@ -61,11 +61,8 @@ After submitting each answer, the system instantly provides feedback by showing 
 2. The quiz is correctly created and contains functioning JSON data 
 
 ## 11. Activity Diagram
-Link, in case image doesn´t load : 
-[View Diagram](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.drawio#R%3Cmxfile%3E%3Cdiagram%20name%3D%22Page-1%22%20id%3D%22e7e014a7-5840-1c2e-5031-d8a46d1fe8dd%22%3E7V1bc5s4FP41ntk%2BJMNVwGOapLvd3XY7m700TxkCis0WkAvYjvvrVwJxkYRjTADZbjvTCRaSwOfy6dPRkTzTr6PnnxN3ufiAfBjONMV%2Fnuk3M03TNdvBf0jJtihRDd0uSuZJ4NOyuuAu%2BAZpoUJLV4EPU6ZihlCYBUu20ENxDL2MKXOTBG3Yak8oZJ%2B6dOdQKLjz3FAs%2FTfwswUtVYFT3%2FgFBvMFfbStgeLGo%2Bt9mSdoFdPnxSiGxZ3ILbuh3zFduD7aNIr025l%2BnSCUFVfR8zUMiVxLiRXt3u24W71yAuOsS4M%2FPqxvVr%2F%2BZr%2F%2FtA6eHv6cK%2F8s4YVBu1m74YrK4srLUEJfOduWEsJvvySXqygsKuhv1zDJAizD391HGH5CaZAFKMZVHlGWoahR4SoM5uRGhpa4dJFFIf6g4kv6bFwNPu%2F8VmolK2x%2FEEUwS7a4Cm1gKlS81PRs%2BnFTq1GnRYuGAgEtc6nhzKuOawniCyrEQwSqCQIVZAlj%2F4oYLf7khW6aBh4rltyeIHmKUgkJ%2BoIF7xVRQwZmiwzKsgSG)
-
-Image itself : 
-![Diagram](https://github.com/GT-XVII/Gamified-Programming/blob/946a4d9357b7e2e7c911124fad10f2b1490838d9/Untitled%20Diagram.drawio.png?raw=true)
+![ActivityDiagram quiz](https://github.com/user-attachments/assets/267a78a3-e111-489e-ae58-1b76f08e72c6)
+rue)
 
 ## 12. Mockup
 Course Description
