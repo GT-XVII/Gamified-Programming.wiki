@@ -61,7 +61,7 @@ After submitting each answer, the system instantly provides feedback by showing 
 2. The quiz is correctly created and contains functioning JSON data 
 
 ## 11. Activity Diagram
-![ActivityDiagramQuiz drawio](https://github.com/user-attachments/assets/9b9ea058-e6fb-415b-a7ce-794aed7a62f9)
+![ActivityDiagramQuiz drawio (1)](https://github.com/user-attachments/assets/d47fd1cd-a982-4dea-bc11-560017dbc43c)
 
 ## 12. Mockup
 Course Description
