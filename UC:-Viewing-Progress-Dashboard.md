@@ -52,7 +52,7 @@ The dashboard displays information such as  completed lessons, and overall perfo
 ![Use Case 2 Diagram](https://github.com/GT-XVII/Gamified-Programming/blob/07b665d1ff06fd99332bf1f1477a798153ea20da/usecase2vers2.drawio.png)
 
 Swim View
-![ActivityDiagramProgress drawio (1)](https://github.com/user-attachments/assets/7783b0f4-de1d-455d-9c07-8abe0dc0e712)
+![ActivityDiagramProgress drawio (2)](https://github.com/user-attachments/assets/d7ed75a0-4643-4895-9492-4a72c783b335)
 
 ## 11. Feature File
 
