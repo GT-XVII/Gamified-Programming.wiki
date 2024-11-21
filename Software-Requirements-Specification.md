@@ -208,5 +208,9 @@ Content Display: The educational content will be displayed before each quiz.
 ![UseCaseDiagram drawio](https://github.com/user-attachments/assets/eaa8318b-cbaa-4649-8ad3-75a6ba3cf531)
 
 
+## 5 Class diagram
+
+https://semester3.wixsite.com/gamifiedprogramming/post/overall-class-diagram
+
 ## 5. Supporting Information
 For more information, visit the project repository or documentation page.
