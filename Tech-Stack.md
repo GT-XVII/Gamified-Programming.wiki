@@ -5,5 +5,7 @@ Front end:
 
 Backend:
 * React
+* Node.js
+* Express.js
 * SQLite
 * Firebase
