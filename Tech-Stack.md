@@ -6,3 +6,4 @@ Front end:
 Backend:
 * React
 * SQLite
+* Firebase
