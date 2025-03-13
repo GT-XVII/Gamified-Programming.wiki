@@ -1,6 +1,6 @@
 Front end:
-* htmx
-* html 5
+* tsx
+* jsx 
 * python
 
 Backend:
