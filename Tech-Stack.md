@@ -4,6 +4,5 @@ Front end:
 * python
 
 Backend:
-* Node.js
-* Express.js
+* React
 * SQLite
