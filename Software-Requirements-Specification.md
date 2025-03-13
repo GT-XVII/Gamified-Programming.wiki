@@ -87,15 +87,18 @@ The vision is to build an interactive platform for learning Python programming. 
 
 ### 2.3 Technology Stack
 
-**Frontend**:
-- **htmx**
-- **HTML5**
-- **Python**
+Front end:
+* tsx
+* jsx 
+* python
 
-**Backend**:
-- **Node.js**
-- **Express.js**
-- **SQLite**
+Backend:
+* React
+* Node.js
+* Express.js
+* SQLite
+* Firebase
+
 
 ## 3. Specific Requirements
 
