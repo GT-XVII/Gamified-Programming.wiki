@@ -80,10 +80,10 @@ The vision is to build an interactive platform for learning Python programming. 
 
 ### 2.2 Use Case Diagram
 
-![Use Case Diagram](./UseCaseDiagramPythonGame.png)
+![UseCase-GamifiedProgramming-Gamified Programming  drawio](https://github.com/user-attachments/assets/5519f463-453b-4f73-89d3-16529b3ad964)
 
-- Green: Planned till December
-- Yellow: Planned till future releases
+- Blue: Semester 3
+- Green: Semester 4
 
 ### 2.3 Technology Stack
 
