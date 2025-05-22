@@ -78,21 +78,9 @@ pytest
 </code></pre>
 <hr>
 <h3>📦 Advanced: Docker-Based Deployment (Optional)</h3>
-<p>You can containerize your full stack if needed. Let me know if you want a Dockerfile and docker-compose for the whole setup.</p>
-<hr>
-<h3>✅ Summary Checklist for Your <code inline="">README.md</code></h3>
 
-Task | Status
--- | --
-Project Description | ✅
-Prerequisites | ✅
-Environment Setup | ✅
-Backend Installation | ✅
-Frontend Installation | ✅
-Supabase Config | ✅
-Running the App | ✅
-Running Tests | ✅
-License, Contributing, etc. | Optional
+<hr>
+<h3>
 
 
 <hr>
