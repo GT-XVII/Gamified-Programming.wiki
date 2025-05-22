@@ -77,7 +77,6 @@ npm run dev  # Or npm start
 pytest
 </code></pre>
 <hr>
-<h3>📦 Advanced: Docker-Based Deployment (Optional)</h3>
 
 <hr>
 <h3>
